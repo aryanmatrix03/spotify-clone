@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotifyClone</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+
+</head>
+
+<body>
+    <nav class="flex">
+
+        <div class="spologo"> <img class="logo" src="logo.svg" alt="logo"> </div>
+
+        <div class="btns flex">
+            <button><img src="home.svg" alt="home"></button>
+            <div class="srchbar flex">
+
+                <div class="srch"> <button class="srchicon"><img src="srchicon.svg" alt=""></button>
+                </div>
+                <div class="search"><input style="width: 20vw; background-color: black" type="search"
+                        placeholder="What do you want to play?"> </input></div>
+                <div class="browse"><button class="browse"><img src="browseicon.svg" alt=""></button></div>
+
+            </div>
+        </div>
+
+        <div class="credential"><button class="btnsignup">Sign up</button>&nbsp;&nbsp;<button class="btnlogin">Log
+                in</button>
+        </div>
+
+    </nav>
+
+    <div class="container flex">
+
+        <div class="left border ">
+            <div class="library">
+                <div class="heading">
+                    <img src="library.svg" alt="">
+                    <h3>Your Library</h3>
+                </div>
+                <div class="songlist">
+                    <ul>
+                    </ul>
+                </div>
+
+                <div class="footerleft">
+
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/">Legal</a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/">Safety & Privacy Center</a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/">Privacy Policy</a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/">Cookies</a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">About Ads</a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/accessibility/">Accessibility</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="right border ">
+            <div class="spotify-playlists">
+                <h1>Playlists</h1>
+                <div class="cardcontainer">
+
+                    <div class="card">
+                        <div class="play">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="50" height="50"
+                                color="#000000" fill="none">
+                                <rect width="24" height="24" fill="#32CD32	" rx="20" ry="20" />
+                                <circle cx="12" cy="12" r="0" stroke="currentcolor" stroke-width=".5" />
+                                <path
+                                    d="M9.5 11.1998V12.8002C9.5 14.3195 9.5 15.0791 9.95576 15.3862C10.4115 15.6932 11.0348 15.3535 12.2815 14.6741L13.7497 13.8738C15.2499 13.0562 16 12.6474 16 12C16 11.3526 15.2499 10.9438 13.7497 10.1262L12.2815 9.32594C11.0348 8.6465 10.4115 8.30678 9.95576 8.61382C9.5 8.92086 9.5 9.6805 9.5 11.1998Z"
+                                    fill="currentcolor" />
+                            </svg>
+
+                        </div>
+                        <img src="rainforestimg.jpeg" alt="">
+                        <p>Recordings from the tropical rainforest </p>
+                    </div>
+
+                    <div class="card">
+                        <img src="jazzimg.jpeg" alt="">
+                        <p>Let these calm Jazz tracks lull you to sleep.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="firesoundimg.jpeg" alt="">
+                        <p>Crackling and popping sounds of fireplaces.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="deepsleepimg.jpeg" alt="">
+                        <p>Soothing, minimalist ambient for deep sleep.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="lofisleepimg.jpeg" alt="">
+                        <p>Instrumental beats for a restful night's sleep.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="deltafqimg.jpeg" alt="">
+                        <p>Use Delta frequencies for the best night's sleep.</p>
+                    </div>
+
+                    <div class="card">
+                        <img src="rainsoundimg.jpeg" alt="">
+                        <p>Simply Rain</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="playbar">
+
+        <div class="seekbar">
+            <div class="circle"></div>
+        </div>
+
+        <div class="abovebar">
+            <div class="songinfo">
+
+            </div>
+
+            <div class="songbtns">
+                <img src="shuffle.svg" alt="">
+                <img id="previous" src="previousbtn.svg" alt="">
+                <img id="play" src="playbutton.svg" alt=""></img>
+                <img id="next" src="nextbtn.svg" alt="">
+                <img src="repeatbtn.svg" alt="">
+            </div>
+
+            <div class="songtime">
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

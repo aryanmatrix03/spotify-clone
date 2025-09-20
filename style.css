@@ -1,0 +1,267 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+nav{
+    background-color: rgb(0, 0, 0);
+    height: 55px;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.logo{
+    
+    width: 40px;
+    padding-left: 30px;
+    
+}
+
+.btns{
+    gap: 10px;
+}
+
+.btns button{
+    width: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(46, 43, 43);
+}
+
+.srchbar{
+    background-color:rgb(42, 42, 42);
+    width: 30vw;
+    height: 40px;
+    border-radius:70px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    position: static;
+    
+}
+
+
+
+.credential{
+    
+}
+
+
+.btnsignup{
+    background-color: rgb(26, 26, 26);
+    font-size: medium;
+    font-weight: bolder;
+    color: rgb(143, 144, 144);
+    width: 100px;
+    border-radius: 25px;
+    border: none;
+    padding: 15px;
+}
+.btnsignup:hover{
+    font-size: 1.1rem;
+    color: white;
+}
+
+.btnlogin{
+    background-color: white;
+    font-size: medium;
+    font-weight: bolder;
+    width: 100px;
+    border-radius: 25px;
+    border: none;
+    padding: 15px;
+}
+.btnlogin:hover{
+    font-size: 1.1rem;
+}
+
+.left{
+    width: 25vw;
+    max-height: 80vh;
+}
+
+.library{
+    background-color: rgb(15, 15, 15);
+    min-height: 80vh;
+    position: relative;
+    flex-wrap: wrap;
+
+}
+
+.heading{
+    
+    background-color: rgb(15, 15, 15);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 32px;
+
+}
+
+.heading img{
+    height: 32px;
+}
+
+.songlist{
+    
+    display: flex;
+   overflow: scroll;
+  
+   height: 444px;
+   
+}
+
+.songlist ul{
+    padding: 0px 20px;
+}
+
+
+.songlist li{
+    font-size: 12px;
+    width: 95%;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    border: 1px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 0px 0px 20px 0px ;
+    padding: 15px ;
+}
+
+.playnow{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    
+}
+
+.playnow span{
+    font-size: 12px;
+}
+
+
+.footerleft{
+    background-color: rgb(15, 15, 15);
+    flex-wrap: wrap;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    position: absolute;
+    bottom: 20px;
+    font-size: 14px;
+    width: 19.5vw;
+    height: 40px;
+    gap:8px;
+   
+   
+   
+}
+
+.footerleft a{
+    color: rgb(115, 115, 115);
+    
+}
+
+.right{
+    background: linear-gradient(rgb(43, 43, 43), rgb(0, 0, 0));
+    width: 75vw;
+    max-height:80vh;
+    overflow: scroll;
+}
+
+.spotify-playlists{
+    padding: 30px;
+    min-height:89.99vh ;
+    
+}
+
+.cardcontainer{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    overflow-y: scroll;
+    max-height: 50vh;
+
+}
+
+.card{
+    position: relative;
+    background-color: #252525 ;   
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.play{
+    position: absolute;
+    top: 150px;
+    right: 25px;
+    opacity: 1;
+    transition: all 1s ease-out;
+}
+
+.card p{
+    font-size: small;
+    font-weight: bolder;
+    color: rgb(139, 139, 139);
+}
+
+.playbar {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    background-color: rgba(28, 25, 25, 0.483);
+    height: 9vh;
+    
+}
+
+.songbtns{
+    display: flex;
+    gap: 20px;
+    height: 32px;
+    width: 230px;
+    top: 6px;
+    cursor: pointer;
+}
+
+.seekbar{
+    background-color: rgba(255, 255, 255, 0.423);
+    display: flex;
+    cursor: pointer;
+    position: absolute;
+    border: 1px solid white;
+    border-radius: 2px;
+    width: 500px;
+    height: 2px;
+    bottom: 10px;
+    margin: 1px;
+}
+
+.circle{
+    background-color: white;
+    position: relative;
+    border-radius: 20px;
+    height: 15px;
+    width: 15px;
+    bottom: 6px;
+    left: 0%;
+    transition: left 0s ;
+}
+
+.abovebar{
+    
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    height: 40px;
+    margin-top: 6px;
+    padding:4px;
+}
